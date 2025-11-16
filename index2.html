@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile Card</title>
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f6f8fb;
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    .card {
+      width: 300px;
+      height: 400px;
+      padding: 20px;             
+      margin: auto;              
+      border: 2px solid #000;    
+      border-radius: 12px;        
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12); 
+      background: #fff;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      overflow: hidden;
+    }
+    .profile-img {
+      width: 150px;              
+      height: 150px;              
+      border-radius: 50%;         
+      object-fit: cover;
+      display: block;
+      margin-top: 0;             
+      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+      flex-shrink: 0;
+    }
+    .name {
+      margin: 6px 0 0 0;
+      font-size: 1.25rem; 
+      line-height: 1.1;
+      text-align: center;
+    }
+
+    .desc {
+      margin: 6px 0 0 0;
+      font-size: 0.95rem; 
+      color: #4a4a4a;
+      text-align: center;
+      padding: 0 6px;
+    }
+
+    .meta {
+      margin-top: auto; 
+      font-size: 0.85rem;
+      color: #666;
+      text-align: center;
+      width: 100%;
+      padding: 8px 6px 0 6px;
+      border-top: 1px dashed rgba(0,0,0,0.06);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" role="region" aria-label="User profile card">
+    <img class="profile-img" src="https://unsplash.com/photos/a-man-in-a-green-shirt-is-posing-for-a-picture-GEnCnYhA1J4" alt="Profile picture">
+
+    <h2 class="name">Alex Johnson</h2>
+    <p class="desc">Full-stack developer • loves building beautiful, accessible interfaces and solving hard problems.</p>
+
+    <div class="meta">Location • Skills • Contact</div>
+  </div>
+
+</body>
+</html>
